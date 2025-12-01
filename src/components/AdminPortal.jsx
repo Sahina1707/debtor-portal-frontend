@@ -2763,3 +2763,9 @@ ACC-10002,NID-987654321,XYZ Finance,8750.50,Personal Loan,2024-02-20,Jane Doe,+1
 };
 
 export default AdminPortal;
+
+
+
+
+
+
