@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(move:*)",
+      "Bash(cmd /c move \"D:\\Collections_Debtor_page\\DebtorPortal.jsx\" \"D:\\Collections_Debtor_page\\src\\components\\DebtorPortal.jsx\")",
+      "Bash(npm run dev:*)",
+      "Bash(tasklist:*)",
+      "Bash(findstr:*)",
+      "Bash(pip install:*)",
+      "Bash(python manage.py runserver:*)",
+      "Bash(timeout:*)",
+      "Bash(curl:*)",
+      "Bash(cmd /c:*)",
+      "Bash(pip show:*)",
+      "Bash(where:*)",
+      "Bash(dir \"C:\\Program Files\\Tesseract-OCR\\tesseract.exe\")",
+      "Bash(dir:*)",
+      "Bash(powershell -Command:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
